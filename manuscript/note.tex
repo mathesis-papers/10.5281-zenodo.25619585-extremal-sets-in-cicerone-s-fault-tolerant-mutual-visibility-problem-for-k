@@ -1,0 +1,86 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2)},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Mutual Kneser visibility; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Extremal sets in Cicerone's fault-tolerant\\ mutual-visibility problem for $K(k+4,2)$}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For the mutual part of Cicerone's Problem~1 (arXiv:2612.20000v1, p.~26), we show by counting omitted pairs that the maximum size of a $k$-fault-tolerant mutual-visibility set in $K(k+4,2)$ is $\binom{k+4}{2}-k-7$ for every integer $k\ge60$.
+Every maximum set omits all pairs through one point and four disjoint pairs among the other points. The key step forces a universal vertex in the graph of omitted pairs.
+\end{abstract}
+
+\section{The question}
+Cicerone \cite[Problem~1, p.~26]{cicerone} writes,
+\begin{quote}
+``For $k\ge1$, determine $f\mu^{(k)}(K(n,2))$ and $f\mu_o^{(k)}(K(n,2))$ throughout the remaining range $7\le n\le2k+5$ with $k<\binom{n-3}{2}$.''
+\end{quote}
+We determine the mutual parameter and all its maximizers for $n=k+4$ and $k\ge60$. The outer parameter is separate. Here $n<2k+6$ and $\binom{n-3}{2}>k+1$, beyond the cases of \cite[Theorem~6.8, p.~25 and (23), p.~24]{cicerone}.
+
+We use the definition of Cicerone, Di Stefano, Klav\v zar and Zhang \cite[Definition~3.1, p.~5]{grid}, recalled in \cite[Definition~2.1, p.~4]{cicerone}.
+\begin{theorem}\label{thm:main}
+Let $k\ge60$ be an integer and $n=k+4$. The vertices of the Kneser graph $K(n,2)$ are the pairs from $[n]=\{1,\ldots,n\}$, with disjoint pairs adjacent. A vertex set $X$ is a $k$-fault-tolerant mutual-visibility set if any two distinct non-adjacent vertices in $X$ admit $k+1$ internally disjoint shortest paths in the graph whose internal vertices lie outside $X$. The maximum size of such a set is
+\[
+ f\mu^{(k)}(K(n,2))=\binom n2-k-7.
+\]
+A set attains this maximum if and only if its omitted pairs form a spanning star on $[n]$ together with a matching of four edges among the leaves.
+\end{theorem}
+
+\section{Counting omitted pairs}
+Following \cite[Theorem~6.8, p.~25]{cicerone}, let $F$ be the graph of omitted pairs on $[n]$. A triple is \emph{active} if it spans at most one edge of $F$. These triples are exactly the unions of two intersecting pairs in $X$. Such pairs are at distance two, with the pairs disjoint from their union as common neighbours. Thus each active triple must leave at least $k+1$ edges of $F$ untouched, one per middle vertex, and this suffices \cite[Lemma~6.5, (22), pp.~22--23]{cicerone}.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+We first characterize feasible sets with $m=|E(F)|=n+3=k+7$. Each active triple may then meet at most six edges.
+
+\emph{Forcing the centre.}
+Let $a$ have maximum degree $D$ in $F$. Suppose $a$ is not universal. If $D\ge7$, a non-neighbour $b\ne a$ has degree at most $m-D\le n-4$, since none of its edges meets $a$. Choose $c$ outside $\{a,b\}$ non-adjacent to $b$. Only $ac$ can occur on this triple, yet it meets all $D$ edges at $a$.
+
+Thus $3\le D\le6$, the lower bound following from $2m>2n$. Let $S$ consist of vertices of degree at least two. Then
+\[
+ 2n+6\le n+(D-1)|S|,\qquad |S|\ge(n+6)/5\ge14.
+\]
+At least seven vertices of $S$ lie outside the closed neighbourhood of $a$. Choose two of them, $b,c$. The triple is active and meets at least $D+2+2-1$ edges, allowing for $bc$ being counted twice. This exceeds six for $D\ge4$. For $D=3$ we can choose $b,c$ non-adjacent, since $b$ has at most three neighbours. This gives at least seven edges again.
+
+\emph{The four remaining edges.}
+Deleting the universal vertex leaves a graph $R$ with four edges. Every active triple consists of leaves of the star. Exactly $n-4=k$ star edges avoid such a triple, so we need one edge of $R$ avoiding it. This is ordinary mutual visibility on $K(n-1,2)$, where Boruzanl{\i} Ekinci and Bujt\'as \cite[Proposition~7.4, p.~14]{b} give the maximum $\binom{n-1}{2}-4$. We now determine which four omissions work.
+
+A matching works since three vertices meet at most three matching edges. Otherwise choose a vertex $v$ incident with at least two edges of $R$. At most two edges remain uncovered. If one more vertex covers them, take it with $v$ and an isolated vertex of $R$ (at most eight vertices meet its edges). This triple spans at most one edge. In the remaining case the two uncovered edges are disjoint and $v$ has degree two. At most one of them joins the two neighbours of $v$. Choose one endpoint of each, taking at least one non-neighbour of $v$. The chosen endpoints are non-adjacent, so together with $v$ they form an active triple. In either case the triple meets all four edges, a contradiction.
+
+\emph{Maximality.}
+If fewer omissions suffice, add omissions up to $n+3$. Feasibility persists since deleting selected pairs preserves all required paths \cite[(5), p.~4]{cicerone}. In the resulting star and matching, any one added edge $e$ is disjoint from at least three matching edges. Take one endpoint from each of these three. This active triple avoids $e$ and meets exactly six edges, leaving exactly $k+1$ witnesses. In the original graph of omissions the triple is still active and has lost at least the witness $e$. Thus fewer omissions are impossible.
+\end{proof}
+
+\noindent\textbf{Verification.} The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityFour.lean#L515-L518}{\texttt{mutual\_four\_exact}}
+proves both attainment and maximality in Theorem~\ref{thm:main} for every $k\ge60$. The predicate \href{https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Kneser/FaultVisibility.lean#L245-L246}{\texttt{MutualShortest}} tests distinct non-adjacent selected vertices. The classification is proved above. The accompanying \texttt{check.py} tests the construction on all triples for $k=60$ and checks all four-edge graphs on eight labelled vertices.
+
+\small
+\begin{thebibliography}{9}
+\bibitem{b} G. Boruzanl{\i} Ekinci and C. Bujt\'as, \emph{Mutual-visibility problems in Kneser and Johnson graphs}, Ars Math. Contemp. 25 (2025), \href{https://doi.org/10.26493/1855-3974.3344.4c8}{\#P3.07}.
+\bibitem{cicerone}
+S. Cicerone, \emph{Co-degree conditions for fault-tolerant mutual-visibility problems in graphs of diameter two}, \href{https://arxiv.org/abs/2612.20000v1}{arXiv:2612.20000v1} (2026).
+\bibitem{grid}
+S. Cicerone, G. Di Stefano, S. Klav\v zar and G. Zhang, \emph{Fault-tolerant mutual-visibility: complexity and solutions for grid-like networks}, \href{https://arxiv.org/abs/2512.01978v1}{arXiv:2512.01978v1} (2025).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang. Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

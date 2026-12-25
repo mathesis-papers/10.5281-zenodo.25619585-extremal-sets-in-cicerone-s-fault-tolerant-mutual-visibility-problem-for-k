@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 53287,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "6978d0ff820f24333a61807dd6c08e2b73fd237978c13663fb9cd1dde9067590",
+      "sha256": "6978d0ff820f24333a61807dd6c08e2b73fd237978c13663fb9cd1dde9067590"
+    },
+    "source": {
+      "bytes": 5916,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "a08bb0135411ed0c0bcba55b95cce5eb84e636df5e1e0ebd8de510914ce6e713",
+      "sha256": "a08bb0135411ed0c0bcba55b95cce5eb84e636df5e1e0ebd8de510914ce6e713"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "For the mutual part of Cicerone's Problem 1 (arXiv:2612.20000v1, p. 26), we show by counting omitted pairs that the maximum size of a k-fault-tolerant mutual-visibility set in K(k+4,2) is binom(k+4,2)-k-7 for every integer k >= 60. Every maximum set omits all pairs through one point and four disjoint pairs among the other points. The key step forces a universal vertex in the graph of omitted pairs.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityFour.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 53287,
+      "sha256": "6978d0ff820f24333a61807dd6c08e2b73fd237978c13663fb9cd1dde9067590",
+      "url": "/api/v1/collected-papers/cicerone-2026-kneser-plus-four-mutual/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-25T03:23:09.667753673Z",
+    "record": "cicerone-2026-kneser-plus-four-mutual",
+    "repository_name": "10.5281-zenodo.25619585-extremal-sets-in-cicerone-s-fault-tolerant-mutual-visibility-problem-for-k",
+    "source": {
+      "bytes": 5916,
+      "sha256": "a08bb0135411ed0c0bcba55b95cce5eb84e636df5e1e0ebd8de510914ce6e713",
+      "url": "/api/v1/collected-papers/cicerone-2026-kneser-plus-four-mutual/files/source?version=1"
+    },
+    "title": "Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2)",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-25T03:23:09.667753673Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "cicerone-2026-kneser-plus-four-mutual"
+  }
+}

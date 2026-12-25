@@ -1,0 +1,41 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:cicerone-2026-kneser-plus-four-mutual:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityFour.lean"
+      },
+      "lineage": "collected:cicerone-2026-kneser-plus-four-mutual:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "cicerone-2026-kneser-plus-four-mutual",
+      "scope": "in_scope",
+      "statement": "Let $k\\ge60$ be an integer and $n=k+4$. The vertices of the Kneser graph $K(n,2)$ are the pairs from $[n]=\\{1,\\ldots,n\\}$, with disjoint pairs adjacent. A vertex set $X$ is a $k$-fault-tolerant mutual-visibility set if any two distinct non-adjacent vertices in $X$ admit $k+1$ internally disjoint shortest paths in the graph whose internal vertices lie outside $X$. The maximum size of such a set is\n\\[\n f\\mu^{(k)}(K(n,2))=\\binom n2-k-7.\n\\]\nA set attains this maximum if and only if its omitted pairs form a spanning star on $[n]$ together with a matching of four edges among the leaves.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2)",
+      "toolchain": null,
+      "version": 1,
+      "work": "cicerone-2026-kneser-plus-four-mutual"
+    }
+  ]
+}

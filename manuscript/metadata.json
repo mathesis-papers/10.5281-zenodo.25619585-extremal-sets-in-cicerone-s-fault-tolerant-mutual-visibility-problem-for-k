@@ -1,0 +1,23 @@
+{
+  "id": "cicerone-2026-kneser-plus-four-mutual",
+  "revision": 1,
+  "problem_ids": [
+    "cicerone-2026-kneser-plus-four-mutual"
+  ],
+  "topic": "Mutual fault-tolerant visibility in K(k+4,2)",
+  "title": "Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2)",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "For the mutual part of Cicerone's Problem 1 (arXiv:2612.20000v1, p. 26), we show by counting omitted pairs that the maximum size of a k-fault-tolerant mutual-visibility set in K(k+4,2) is binom(k+4,2)-k-7 for every integer k >= 60. Every maximum set omits all pairs through one point and four disjoint pairs among the other points. The key step forces a universal vertex in the graph of omitted pairs.",
+  "summary": "For every integer k >= 60 the maximum size of a k-fault-tolerant mutual-visibility set in K(k+4,2) is binom(k+4,2)-k-7. The omitted pairs of every maximizer form a spanning star and a matching of four edges on its leaves.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c2486bed77d3cf411c743e0a4b0cb3eb5abad0d3/D5/S3/Combinatorics/Graph/Kneser/FaultVisibilityFour.lean"
+}
