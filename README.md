@@ -5,13 +5,15 @@
 For the mutual part of Cicerone's Problem 1 (arXiv:2612.20000v1, p. 26), we show by counting omitted pairs that the maximum size of a k-fault-tolerant mutual-visibility set in K(k+4,2) is binom(k+4,2)-k-7 for every integer k >= 60. Every maximum set omits all pairs through one point and four disjoint pairs among the other points. The key step forces a universal vertex in the graph of omitted pairs.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25619586](https://doi.org/10.5281/zenodo.25619586)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25619585](https://doi.org/10.5281/zenodo.25619585)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [cicerone-2026-kneser-plus-four-mutual](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cicerone-2026-kneser-plus-four-mutual?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2). Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cicerone-2026-kneser-plus-four-mutual?version=1
+Haobo Ma, Wenlin Zhang (2026). Extremal sets in Cicerone's fault-tolerant mutual-visibility problem for K(k+4,2). Mathesis, version 1. https://doi.org/10.5281/zenodo.25619586
 
 ## Statement progress
 
